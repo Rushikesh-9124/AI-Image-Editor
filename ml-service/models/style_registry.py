@@ -57,7 +57,7 @@ STYLE_REGISTRY: dict[str, StyleDefinition] = {
         ip_adapter_scale=0.65,
         default_guidance=8.0,
         default_strength=0.75,
-        use_refiner=True,
+        use_refiner=False,
     ),
 
     "pixar": StyleDefinition(
@@ -77,7 +77,7 @@ STYLE_REGISTRY: dict[str, StyleDefinition] = {
         ip_adapter_scale=0.70,
         default_guidance=8.5,
         default_strength=0.80,
-        use_refiner=True,
+        use_refiner=False,
     ),
 
     "anime": StyleDefinition(
@@ -118,7 +118,7 @@ STYLE_REGISTRY: dict[str, StyleDefinition] = {
         controlnet_conditioning_scale=0.75,
         default_guidance=9.0,
         default_strength=0.85,
-        use_refiner=True,
+        use_refiner=False,
     ),
 
     "oil_painting": StyleDefinition(
@@ -138,7 +138,7 @@ STYLE_REGISTRY: dict[str, StyleDefinition] = {
         ip_adapter_scale=0.60,
         default_guidance=8.0,
         default_strength=0.72,
-        use_refiner=True,
+        use_refiner=False,
     ),
 
     "watercolor": StyleDefinition(
@@ -238,7 +238,7 @@ STYLE_REGISTRY: dict[str, StyleDefinition] = {
         controlnet_conditioning_scale=0.60,
         default_guidance=8.5,
         default_strength=0.77,
-        use_refiner=True,
+        use_refiner=False,
     ),
 
     "low_poly": StyleDefinition(
