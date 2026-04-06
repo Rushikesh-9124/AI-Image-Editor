@@ -207,6 +207,7 @@ class PipelineManager:
 
         pipe.enable_vae_slicing()
         pipe.enable_vae_tiling()
+        pipe.vae = pipe.vae.to("cpu")
 
         return pipe
 
