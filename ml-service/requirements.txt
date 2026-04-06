@@ -1,0 +1,42 @@
+# Core ML Framework
+torch==2.3.0
+torchvision==0.18.0
+torchaudio==2.3.0
+
+# Diffusers ecosystem (Stable Diffusion XL + ControlNet + IP-Adapter)
+diffusers==0.29.0
+transformers==4.41.2
+accelerate==0.30.0
+safetensors==0.4.3
+peft==0.11.1
+
+# Image processing
+Pillow==10.3.0
+opencv-python-headless==4.9.0.80
+scikit-image==0.23.2
+imageio==2.34.1
+numpy==1.26.4
+
+# ControlNet preprocessing
+controlnet-aux==0.0.9
+
+# IP-Adapter
+ip-adapter @ git+https://github.com/tencent-ailab/IP-Adapter.git
+
+# API server
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+aiofiles==23.2.1
+
+# Utilities
+huggingface-hub==0.23.3
+requests==2.32.2
+python-dotenv==1.0.1
+psutil==5.9.8
+pydantic==2.7.3
+pydantic-settings==2.3.0
+loguru==0.7.2
+
+# xformers for memory-efficient attention (GPU)
+xformers==0.0.26.post1
